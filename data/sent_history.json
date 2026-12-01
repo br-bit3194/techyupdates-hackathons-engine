@@ -1,130 +1,4 @@
 {
-  "unstop:elucode 7": {
-    "title": "ELUCode - 7",
-    "norm_title": "elucode 7",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/elucode-7-edulinkup-1783260",
-    "norm_url": "https://unstop.com/hackathons/elucode-7-edulinkup-1783260",
-    "deadline": "07 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:rovermaggedon": {
-    "title": "Rovermaggedon",
-    "norm_title": "rovermaggedon",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/rovermaggedon-iit-madras-1783515",
-    "norm_url": "https://unstop.com/hackathons/rovermaggedon-iit-madras-1783515",
-    "deadline": "04 Jan 2027",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:synapase 30": {
-    "title": "Synapase 3.0",
-    "norm_title": "synapase 30",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/synapase-30-kalindi-college-kc-university-of-delhi-du-delhi-1787967",
-    "norm_url": "https://unstop.com/hackathons/synapase-30-kalindi-college-kc-university-of-delhi-du-delhi-1787967",
-    "deadline": "13 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:technova 2027": {
-    "title": "Technova 2027",
-    "norm_title": "technova 2027",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/technova-2027-burhani-college-mumbai-1786992",
-    "norm_url": "https://unstop.com/hackathons/technova-2027-burhani-college-mumbai-1786992",
-    "deadline": "22 Jan 2027",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:code shift 2026": {
-    "title": "CODE SHIFT 2026",
-    "norm_title": "code shift 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/code-shift-2026-infotechiezz-1786387",
-    "norm_url": "https://unstop.com/hackathons/code-shift-2026-infotechiezz-1786387",
-    "deadline": "08 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class xii": {
-    "title": "Nexus Quest - Class XII",
-    "norm_title": "nexus quest class xii",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-xii-nexus-quest-iit-hyderabad-1762808",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-xii-nexus-quest-iit-hyderabad-1762808",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class ix": {
-    "title": "Nexus Quest - Class IX",
-    "norm_title": "nexus quest class ix",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-ix-nexus-quest-iit-hyderabad-1763836",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-ix-nexus-quest-iit-hyderabad-1763836",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class viii": {
-    "title": "Nexus Quest - Class VIII",
-    "norm_title": "nexus quest class viii",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-viii-nexus-quest-iit-hyderabad-1763837",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-viii-nexus-quest-iit-hyderabad-1763837",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class vii": {
-    "title": "Nexus Quest - Class VII",
-    "norm_title": "nexus quest class vii",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-vii-nexus-quest-iit-hyderabad-1763839",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-vii-nexus-quest-iit-hyderabad-1763839",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:whats your aiq daily ai quiz challenge win exciting gadgets": {
-    "title": "What's Your AI-Q? – Daily AI Quiz Challenge | Win Exciting Gadgets",
-    "norm_title": "whats your aiq daily ai quiz challenge win exciting gadgets",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/whats-your-ai-q-daily-ai-quiz-challenge-win-exciting-gadgets-ies-university-bhopal-1787458",
-    "norm_url": "https://unstop.com/quiz/whats-your-ai-q-daily-ai-quiz-challenge-win-exciting-gadgets-ies-university-bhopal-1787458",
-    "deadline": "14 Dec 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class x": {
-    "title": "Nexus Quest - Class X",
-    "norm_title": "nexus quest class x",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-x-nexus-quest-iit-hyderabad-1762845",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-x-nexus-quest-iit-hyderabad-1762845",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class vi": {
-    "title": "Nexus Quest - Class VI",
-    "norm_title": "nexus quest class vi",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-vi-nexus-quest-iit-hyderabad-1763841",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-vi-nexus-quest-iit-hyderabad-1763841",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:nexus quest class xi": {
-    "title": "Nexus Quest - Class XI",
-    "norm_title": "nexus quest class xi",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/nexus-quest-class-xi-nexus-quest-iit-hyderabad-1762844",
-    "norm_url": "https://unstop.com/quiz/nexus-quest-class-xi-nexus-quest-iit-hyderabad-1762844",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
-  "unstop:shaastra inturn 2027": {
-    "title": "SHAASTRA INTURN 2027",
-    "norm_title": "shaastra inturn 2027",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/shaastra-inturn-2027-indian-institute-of-technology-iit-chennai-1774878",
-    "norm_url": "https://unstop.com/quiz/shaastra-inturn-2027-indian-institute-of-technology-iit-chennai-1774878",
-    "deadline": "30 Dec 2026",
-    "first_seen": "2026-11-01T09:31:05.540815+00:00"
-  },
   "unstop (xavier school of management (xlri)):project last mile analytics case challenge": {
     "title": "Project Last Mile: Analytics Case Challenge",
     "norm_title": "project last mile analytics case challenge",
@@ -3733,5 +3607,194 @@
     "norm_url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-2-aspireup-1836036",
     "deadline": "06 Dec 2026",
     "first_seen": "2026-11-30T12:03:28.459312+00:00"
+  },
+  "unstop (karunya institute of technology and sciences (kits), coimbatore):aurelion 20 international ai innovation camp and hackathon": {
+    "title": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
+    "norm_title": "aurelion 20 international ai innovation camp and hackathon",
+    "platform": "Unstop (Karunya Institute of Technology and Sciences (KITS), Coimbatore)",
+    "apply_url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
+    "norm_url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
+    "deadline": "10 Feb 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (army institute of technology, pune):smart mobility innovation challenge 2026": {
+    "title": "Smart Mobility Innovation Challenge 2026",
+    "norm_title": "smart mobility innovation challenge 2026",
+    "platform": "Unstop (Army Institute of technology, Pune)",
+    "apply_url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+    "norm_url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+    "deadline": "18 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (zero-g hacks):zerog hacks free 72hour online 3d cad slicer hackathon": {
+    "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
+    "norm_title": "zerog hacks free 72hour online 3d cad slicer hackathon",
+    "platform": "Unstop (Zero-G Hacks)",
+    "apply_url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
+    "norm_url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
+    "deadline": "15 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (malaviya national institute of technology (mnit), jaipur):genisys": {
+    "title": "Genisys",
+    "norm_title": "genisys",
+    "platform": "Unstop (Malaviya National Institute of Technology (MNIT), Jaipur)",
+    "apply_url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+    "norm_url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+    "deadline": "10 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (army institute of technology,pune):genesis 6": {
+    "title": "GENESIS 6",
+    "norm_title": "genesis 6",
+    "platform": "Unstop (Army institute of technology,Pune)",
+    "apply_url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+    "norm_url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+    "deadline": "06 Mar 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (hax baby):clone hackathon": {
+    "title": "Clone Hackathon",
+    "norm_title": "clone hackathon",
+    "platform": "Unstop (haX baby)",
+    "apply_url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+    "norm_url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+    "deadline": "06 Jan 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (indian institute of management (iim), kozhikode - kochi campus):bot folio": {
+    "title": "Bot Folio",
+    "norm_title": "bot folio",
+    "platform": "Unstop (Indian Institute of Management (IIM), Kozhikode - Kochi Campus)",
+    "apply_url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+    "norm_url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+    "deadline": "16 Jan 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (vishwakarma institute of technology, pune):webverse 2026": {
+    "title": "Webverse 2026",
+    "norm_title": "webverse 2026",
+    "platform": "Unstop (Vishwakarma Institute Of Technology, Pune)",
+    "apply_url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+    "norm_url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+    "deadline": "16 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (gyan setu):build setu 2026 national prototype ai hackathon": {
+    "title": "Build Setu 2026: National Prototype & Ai Hackathon",
+    "norm_title": "build setu 2026 national prototype ai hackathon",
+    "platform": "Unstop (Gyan Setu)",
+    "apply_url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+    "norm_url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+    "deadline": "08 Jan 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (alglorythm):the algo of delhi 2026 national hackathon by al glory thm": {
+    "title": "The Algo of Delhi 2026 – National Hackathon by Al Glory Thm",
+    "norm_title": "the algo of delhi 2026 national hackathon by al glory thm",
+    "platform": "Unstop (AlGloryThm)",
+    "apply_url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
+    "norm_url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
+    "deadline": "30 Jan 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (panimalar engineering college (pec), chennai):dataxscape 20": {
+    "title": "DATAXSCAPE 2.0",
+    "norm_title": "dataxscape 20",
+    "platform": "Unstop (Panimalar Engineering College (PEC), Chennai)",
+    "apply_url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+    "norm_url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+    "deadline": "13 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (aditya university):java coding assessment 01122026": {
+    "title": "Java Coding Assessment 01-12-2026",
+    "norm_title": "java coding assessment 01122026",
+    "platform": "Unstop (Aditya University)",
+    "apply_url": "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+    "norm_url": "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+    "deadline": "01 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (tegh bit gamming society):online ipl auction": {
+    "title": "Online IPL Auction",
+    "norm_title": "online ipl auction",
+    "platform": "Unstop (Tegh Bit Gamming Society)",
+    "apply_url": "https://unstop.com/quiz/online-ipl-auction-tegh-bit-gamming-society-1837914",
+    "norm_url": "https://unstop.com/quiz/online-ipl-auction-tegh-bit-gamming-society-1837914",
+    "deadline": "09 Jan 2027",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (rr institute of modern technology):technical skills assessment mcq coding challenge": {
+    "title": "Technical Skills Assessment – MCQ & Coding Challenge",
+    "norm_title": "technical skills assessment mcq coding challenge",
+    "platform": "Unstop (RR Institute of Modern Technology)",
+    "apply_url": "https://unstop.com/quiz/technical-skills-assessment-mcq-coding-challenge-rr-institute-of-modern-technology-1836645",
+    "norm_url": "https://unstop.com/quiz/technical-skills-assessment-mcq-coding-challenge-rr-institute-of-modern-technology-1836645",
+    "deadline": "14 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (gyan setu):mind machine national ai logic sprint 2026": {
+    "title": "Mind & Machine: National AI & Logic Sprint 2026",
+    "norm_title": "mind machine national ai logic sprint 2026",
+    "platform": "Unstop (Gyan Setu)",
+    "apply_url": "https://unstop.com/quiz/mind-machine-national-ai-logic-sprint-2026-gyan-setu-1825055",
+    "norm_url": "https://unstop.com/quiz/mind-machine-national-ai-logic-sprint-2026-gyan-setu-1825055",
+    "deadline": "27 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):branded and buttered quiz 8 the feeling you paid for": {
+    "title": "Branded and Buttered : Quiz 8: The Feeling You Paid For",
+    "norm_title": "branded and buttered quiz 8 the feeling you paid for",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/branded-and-buttered-quiz-8-the-feeling-you-paid-for-iim-rohtak-1837231",
+    "norm_url": "https://unstop.com/quiz/branded-and-buttered-quiz-8-the-feeling-you-paid-for-iim-rohtak-1837231",
+    "deadline": "03 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (hp tech board):codeparas technologies": {
+    "title": "Codeparas Technologies",
+    "norm_title": "codeparas technologies",
+    "platform": "Unstop (Hp Tech Board)",
+    "apply_url": "https://unstop.com/quiz/codeparas-technologies-hp-tech-board-1822398",
+    "norm_url": "https://unstop.com/quiz/codeparas-technologies-hp-tech-board-1822398",
+    "deadline": "14 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (indian institute of technology (iit), hyderabad):nexus quest class viii": {
+    "title": "Nexus Quest - Class VIII",
+    "norm_title": "nexus quest class viii",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Hyderabad)",
+    "apply_url": "https://unstop.com/quiz/nexus-quest-class-viii-nexus-quest-iit-hyderabad-1763837",
+    "norm_url": "https://unstop.com/quiz/nexus-quest-class-viii-nexus-quest-iit-hyderabad-1763837",
+    "deadline": "08 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "unstop (indian institute of technology (iit), hyderabad):nexus quest class vi": {
+    "title": "Nexus Quest - Class VI",
+    "norm_title": "nexus quest class vi",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Hyderabad)",
+    "apply_url": "https://unstop.com/quiz/nexus-quest-class-vi-nexus-quest-iit-hyderabad-1763841",
+    "norm_url": "https://unstop.com/quiz/nexus-quest-class-vi-nexus-quest-iit-hyderabad-1763841",
+    "deadline": "08 Dec 2026",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "superteam earn:the pumpcat ticket hunt": {
+    "title": "The PumpCat Ticket Hunt",
+    "norm_title": "the pumpcat ticket hunt",
+    "platform": "Superteam Earn",
+    "apply_url": "https://earn.superteam.fun/listings/bounties/the-pumpcat-ticket-hunt",
+    "norm_url": "https://earn.superteam.fun/listings/bounties/the-pumpcat-ticket-hunt",
+    "deadline": "2026-12-04",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
+  },
+  "superteam earn:create an engaging x thread introducing aqevu": {
+    "title": "Create an Engaging X Thread Introducing Aqevu",
+    "norm_title": "create an engaging x thread introducing aqevu",
+    "platform": "Superteam Earn",
+    "apply_url": "https://earn.superteam.fun/listings/bounties/create-an-engaging-x-thread-introducing-aqevu",
+    "norm_url": "https://earn.superteam.fun/listings/bounties/create-an-engaging-x-thread-introducing-aqevu",
+    "deadline": "2026-12-05",
+    "first_seen": "2026-12-01T19:42:29.547378+00:00"
   }
 }
