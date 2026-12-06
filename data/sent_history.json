@@ -1,103 +1,4 @@
 {
-  "unstop:technothon": {
-    "title": "Technothon",
-    "norm_title": "technothon",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/technothon-national-institute-of-technology-nit-agartala-1797032",
-    "norm_url": "https://unstop.com/hackathons/technothon-national-institute-of-technology-nit-agartala-1797032",
-    "deadline": "14 Nov 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:remote robotics hackathon": {
-    "title": "Remote Robotics Hackathon",
-    "norm_title": "remote robotics hackathon",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/remote-robotics-hackathon-pes-university-pesu-bengaluru-1795134",
-    "norm_url": "https://unstop.com/hackathons/remote-robotics-hackathon-pes-university-pesu-bengaluru-1795134",
-    "deadline": "18 Nov 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:nexathon next gen hackathon": {
-    "title": "Nexathon : Next Gen Hackathon",
-    "norm_title": "nexathon next gen hackathon",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/nexathon-school-of-computers-ips-academy-indore-1795775",
-    "norm_url": "https://unstop.com/hackathons/nexathon-school-of-computers-ips-academy-indore-1795775",
-    "deadline": "09 Jan 2027",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:central india hackathon 40": {
-    "title": "Central India Hackathon 4.0",
-    "norm_title": "central india hackathon 40",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/central-india-hackathon-40-suryodaya-college-of-engineering-technology-nagpur-1788753",
-    "norm_url": "https://unstop.com/hackathons/central-india-hackathon-40-suryodaya-college-of-engineering-technology-nagpur-1788753",
-    "deadline": "23 Jan 2027",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:flare": {
-    "title": "Flare",
-    "norm_title": "flare",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/flare-hoollow-1797543",
-    "norm_url": "https://unstop.com/hackathons/flare-hoollow-1797543",
-    "deadline": "30 Nov 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:constitutional quiz competition": {
-    "title": "Constitutional Quiz Competition",
-    "norm_title": "constitutional quiz competition",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/constitutional-quiz-competition-the-legal-elite-council-1797956",
-    "norm_url": "https://unstop.com/quiz/constitutional-quiz-competition-the-legal-elite-council-1797956",
-    "deadline": "25 Nov 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:gyantrix": {
-    "title": "Gyantrix",
-    "norm_title": "gyantrix",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/gyantrix-catalyst-crew-dev-community-1792515",
-    "norm_url": "https://unstop.com/quiz/gyantrix-catalyst-crew-dev-community-1792515",
-    "deadline": "09 Dec 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:the leadership lab": {
-    "title": "The Leadership Lab",
-    "norm_title": "the leadership lab",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/the-leadership-lab-iim-rohtak-1796542",
-    "norm_url": "https://unstop.com/quiz/the-leadership-lab-iim-rohtak-1796542",
-    "deadline": "07 Nov 2026",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:techstorm": {
-    "title": "Techstorm",
-    "norm_title": "techstorm",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/techstorm-solutions-2k27-army-institute-of-technology-ait-pune-1797214",
-    "norm_url": "https://unstop.com/quiz/techstorm-solutions-2k27-army-institute-of-technology-ait-pune-1797214",
-    "deadline": "05 Mar 2027",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:inquizzitive": {
-    "title": "InQuizzitive",
-    "norm_title": "inquizzitive",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/inquizzitive-indian-institute-of-management-iim-kozhikode-1797017",
-    "norm_url": "https://unstop.com/quiz/inquizzitive-indian-institute-of-management-iim-kozhikode-1797017",
-    "deadline": "17 Jan 2027",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
-  "unstop:placement apti quiz": {
-    "title": "Placement Apti Quiz",
-    "norm_title": "placement apti quiz",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/placement-apti-quiz-solutions-2k27-army-institute-of-technology-ait-pune-1797250",
-    "norm_url": "https://unstop.com/quiz/placement-apti-quiz-solutions-2k27-army-institute-of-technology-ait-pune-1797250",
-    "deadline": "05 Mar 2027",
-    "first_seen": "2026-11-06T09:37:50.311642+00:00"
-  },
   "unstop (product space):ai product buildathon": {
     "title": "AI Product Buildathon",
     "norm_title": "ai product buildathon",
@@ -3886,5 +3787,185 @@
     "norm_url": "https://unstop.com/quiz/branded-buttered-quiz-9-the-calendar-sells-it-iim-rohtak-1842623",
     "deadline": "06 Dec 2026",
     "first_seen": "2026-12-05T11:00:08.287312+00:00"
+  },
+  "unstop (kj somaiya college of science & commerce, mumbai, maharashtra):realms 20 national xr hackathon": {
+    "title": "Realms 2.0 – National XR Hackathon",
+    "norm_title": "realms 20 national xr hackathon",
+    "platform": "Unstop (KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra)",
+    "apply_url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
+    "norm_url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
+    "deadline": "21 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (d.y. patil ramrao adik institute of technology (rait), navi mumbai):codesummit 30 national level coding competition": {
+    "title": "Codesummit 3.0 – National Level Coding Competition",
+    "norm_title": "codesummit 30 national level coding competition",
+    "platform": "Unstop (D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai)",
+    "apply_url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+    "norm_url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+    "deadline": "02 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (droidecks):vytron26 hackathon": {
+    "title": "VYTRON'26 Hackathon",
+    "norm_title": "vytron26 hackathon",
+    "platform": "Unstop (Droidecks)",
+    "apply_url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+    "norm_url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+    "deadline": "14 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (wecodecoders):codeofduty hackathon": {
+    "title": "CodeOfDuty Hackathon",
+    "norm_title": "codeofduty hackathon",
+    "platform": "Unstop (WeCodeCoders)",
+    "apply_url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+    "norm_url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+    "deadline": "06 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (beunwrapd):beyond limits 2027": {
+    "title": "Beyond Limits 2027",
+    "norm_title": "beyond limits 2027",
+    "platform": "Unstop (Beunwrapd)",
+    "apply_url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
+    "norm_url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
+    "deadline": "01 Feb 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (birla institute of management technology (bimtech), greater noida):foodpreneur": {
+    "title": "Foodpreneur",
+    "norm_title": "foodpreneur",
+    "platform": "Unstop (Birla Institute of Management Technology (BIMTECH), Greater Noida)",
+    "apply_url": "https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963",
+    "norm_url": "https://unstop.com/quiz/foodpreneur-birla-institute-of-management-technology-bimtech-greater-noida-1844963",
+    "deadline": "07 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (saraswati college of engineering, kharghar):cloudquest saraswati college of engineering quiz": {
+    "title": "CloudQuest - Saraswati College of Engineering (Quiz)",
+    "norm_title": "cloudquest saraswati college of engineering quiz",
+    "platform": "Unstop (Saraswati College of Engineering, Kharghar)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-saraswati-college-of-engineering-saraswati-college-of-engineering-kharghar-1845330",
+    "norm_url": "https://unstop.com/quiz/cloudquest-saraswati-college-of-engineering-saraswati-college-of-engineering-kharghar-1845330",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (srm university (srmap), andhra pradesh):cloudquest srm university ap quiz": {
+    "title": "CloudQuest - SRM University AP (Quiz)",
+    "norm_title": "cloudquest srm university ap quiz",
+    "platform": "Unstop (SRM University (SRMAP), Andhra Pradesh)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-srm-university-ap-quiz-srm-university-srmap-andhra-pradesh-1845327",
+    "norm_url": "https://unstop.com/quiz/cloudquest-srm-university-ap-quiz-srm-university-srmap-andhra-pradesh-1845327",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (central university of karnataka):cloud quest central university of karnataka quiz": {
+    "title": "Cloud Quest - Central University of Karnataka (Quiz)",
+    "norm_title": "cloud quest central university of karnataka quiz",
+    "platform": "Unstop (Central University of Karnataka)",
+    "apply_url": "https://unstop.com/quiz/cloud-quest-central-university-of-karnataka-quiz-central-university-of-karnataka-1845328",
+    "norm_url": "https://unstop.com/quiz/cloud-quest-central-university-of-karnataka-quiz-central-university-of-karnataka-1845328",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (chandigarh university (cu), ajitgarh, punjab):cloudquest chandigarh university quiz": {
+    "title": "CloudQuest - Chandigarh University (Quiz)",
+    "norm_title": "cloudquest chandigarh university quiz",
+    "platform": "Unstop (Chandigarh University (CU), Ajitgarh, Punjab)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-chandigarh-university-quiz-chandigarh-university-cu-ajitgarh-punjab-1845329",
+    "norm_url": "https://unstop.com/quiz/cloudquest-chandigarh-university-quiz-chandigarh-university-cu-ajitgarh-punjab-1845329",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (cmr engineering college):cloudquest cmr engineering college quiz": {
+    "title": "CloudQuest - CMR Engineering College (Quiz)",
+    "norm_title": "cloudquest cmr engineering college quiz",
+    "platform": "Unstop (CMR Engineering College)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-cmr-engineering-college-quiz-cmr-engineering-college-1843954",
+    "norm_url": "https://unstop.com/quiz/cloudquest-cmr-engineering-college-quiz-cmr-engineering-college-1843954",
+    "deadline": "31 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (pune vidyarthi griha's college of engineering and technology (pvgcet), nashik):cloudquest pvgcet quiz": {
+    "title": "CloudQuest - PVGCET (Quiz)",
+    "norm_title": "cloudquest pvgcet quiz",
+    "platform": "Unstop (Pune Vidyarthi Griha's College of Engineering and Technology (PVGCET), Nashik)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-pvgcet-quiz-pune-vidyarthi-grihas-college-of-engineering-and-technology-pvgcet-nashik-1844723",
+    "norm_url": "https://unstop.com/quiz/cloudquest-pvgcet-quiz-pune-vidyarthi-grihas-college-of-engineering-and-technology-pvgcet-nashik-1844723",
+    "deadline": "05 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (dr. bapuji salunkhe institute of engineering & technology, kolhapur, maharashtra):cloudquest dr bapuji salunkhe institute of engineering and technology quiz": {
+    "title": "CloudQuest - Dr. Bapuji Salunkhe Institute Of Engineering and Technology (Quiz)",
+    "norm_title": "cloudquest dr bapuji salunkhe institute of engineering and technology quiz",
+    "platform": "Unstop (Dr. Bapuji Salunkhe Institute of Engineering & Technology, Kolhapur, Maharashtra)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-dr-bapuji-salunkhe-institute-of-engineering-and-technology-quiz-dr-bapuji-salunkhe-institute-of-engineer-1845324",
+    "norm_url": "https://unstop.com/quiz/cloudquest-dr-bapuji-salunkhe-institute-of-engineering-and-technology-quiz-dr-bapuji-salunkhe-institute-of-engineer-1845324",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (ambedkar delhi skill and entrepreneurship university (dseu), shakarpur campus- i, delhi):the 5minute mystery hunt national puzzle challenge": {
+    "title": "The 5-Minute Mystery Hunt: National Puzzle Challenge",
+    "norm_title": "the 5minute mystery hunt national puzzle challenge",
+    "platform": "Unstop (Ambedkar Delhi Skill and Entrepreneurship University (DSEU), Shakarpur Campus- I, Delhi)",
+    "apply_url": "https://unstop.com/quiz/the-5-minute-mystery-hunt-national-logic-puzzle-quiz-ambedkar-delhi-skill-and-entrepreneurship-university-dseu-shak-1843748",
+    "norm_url": "https://unstop.com/quiz/the-5-minute-mystery-hunt-national-logic-puzzle-quiz-ambedkar-delhi-skill-and-entrepreneurship-university-dseu-shak-1843748",
+    "deadline": "15 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (project elevate):mind your business the young innovators challenge": {
+    "title": "Mind Your Business – The Young Innovators Challenge",
+    "norm_title": "mind your business the young innovators challenge",
+    "platform": "Unstop (Project Elevate)",
+    "apply_url": "https://unstop.com/quiz/mind-your-business-the-young-innovators-challenge-project-elevate-1844873",
+    "norm_url": "https://unstop.com/quiz/mind-your-business-the-young-innovators-challenge-project-elevate-1844873",
+    "deadline": "19 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (quiznex):ai daily quiz challenge 2026": {
+    "title": "AI Daily Quiz Challenge 2026",
+    "norm_title": "ai daily quiz challenge 2026",
+    "platform": "Unstop (QuizNex)",
+    "apply_url": "https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789",
+    "norm_url": "https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789",
+    "deadline": "10 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (priyadarshini bhagwati college of engineering (pbce), nagpur):cloudquest priyadarshini bhagwati college of engineering quiz": {
+    "title": "CloudQuest - Priyadarshini Bhagwati College of Engineering (Quiz)",
+    "norm_title": "cloudquest priyadarshini bhagwati college of engineering quiz",
+    "platform": "Unstop (Priyadarshini Bhagwati College Of Engineering (PBCE), Nagpur)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-priyadarshini-bhagwati-college-of-engineering-quiz-priyadarshini-bhagwati-college-of-engineering-pbce-na-1845333",
+    "norm_url": "https://unstop.com/quiz/cloudquest-priyadarshini-bhagwati-college-of-engineering-quiz-priyadarshini-bhagwati-college-of-engineering-pbce-na-1845333",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (chandigarh university (cu), ajitgarh, punjab):cloudquest chandigarh university up quiz": {
+    "title": "CloudQuest - Chandigarh University UP (Quiz)",
+    "norm_title": "cloudquest chandigarh university up quiz",
+    "platform": "Unstop (Chandigarh University (CU), Ajitgarh, Punjab)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-chandigarh-university-up-quiz-chandigarh-university-cu-ajitgarh-punjab-1845848",
+    "norm_url": "https://unstop.com/quiz/cloudquest-chandigarh-university-up-quiz-chandigarh-university-cu-ajitgarh-punjab-1845848",
+    "deadline": "06 Dec 2026",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (shri vishnu engineering college for women (svecw), andhra pradesh):cloudquest shri vishnu engineering college for women quiz": {
+    "title": "CloudQuest - Shri Vishnu Engineering College For Women (Quiz)",
+    "norm_title": "cloudquest shri vishnu engineering college for women quiz",
+    "platform": "Unstop (Shri Vishnu Engineering College for Women (SVECW), Andhra Pradesh)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-shri-vishnu-engineering-college-for-women-quiz-shri-vishnu-engineering-college-for-women-svecw-andhra-pr-1845325",
+    "norm_url": "https://unstop.com/quiz/cloudquest-shri-vishnu-engineering-college-for-women-quiz-shri-vishnu-engineering-college-for-women-svecw-andhra-pr-1845325",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
+  },
+  "unstop (rungta college of engineering & technology):cloudquest risu quiz": {
+    "title": "CloudQuest - RISU (Quiz)",
+    "norm_title": "cloudquest risu quiz",
+    "platform": "Unstop (Rungta College Of Engineering & Technology)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-risu-quiz-rungta-college-of-engineering-technology-1843786",
+    "norm_url": "https://unstop.com/quiz/cloudquest-risu-quiz-rungta-college-of-engineering-technology-1843786",
+    "deadline": "05 Jan 2027",
+    "first_seen": "2026-12-06T10:41:20.150340+00:00"
   }
 }
