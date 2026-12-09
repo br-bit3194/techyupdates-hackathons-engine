@@ -1,49 +1,4 @@
 {
-  "unstop:she code": {
-    "title": "She Code",
-    "norm_title": "she code",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/she-code-solutions-2k27-army-institute-of-technology-pune-1802089",
-    "norm_url": "https://unstop.com/hackathons/she-code-solutions-2k27-army-institute-of-technology-pune-1802089",
-    "deadline": "05 Mar 2027",
-    "first_seen": "2026-11-09T10:03:21.172371+00:00"
-  },
-  "unstop:intercollege coding competition 2026": {
-    "title": "Inter-College Coding Competition 2026",
-    "norm_title": "intercollege coding competition 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/inter-college-coding-competition-2026-college-of-engineering-and-managementkolaghat-1801814",
-    "norm_url": "https://unstop.com/hackathons/inter-college-coding-competition-2026-college-of-engineering-and-managementkolaghat-1801814",
-    "deadline": "15 Nov 2026",
-    "first_seen": "2026-11-09T10:03:21.172371+00:00"
-  },
-  "unstop:aptimasterai competitive aptitude quiz competition 2026": {
-    "title": "APTI-MASTER-AI Competitive Aptitude Quiz Competition 2026",
-    "norm_title": "aptimasterai competitive aptitude quiz competition 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/apti-master-ai-competitive-aptitude-quiz-competition-2026-matrucare-ai-1802131",
-    "norm_url": "https://unstop.com/quiz/apti-master-ai-competitive-aptitude-quiz-competition-2026-matrucare-ai-1802131",
-    "deadline": "25 Nov 2026",
-    "first_seen": "2026-11-09T10:03:21.172371+00:00"
-  },
-  "unstop:statistics for analysts challenge 1": {
-    "title": "Statistics for Analysts Challenge 1",
-    "norm_title": "statistics for analysts challenge 1",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/statistics-for-analysts-challenge-1-campusfirst-india-1801626",
-    "norm_url": "https://unstop.com/quiz/statistics-for-analysts-challenge-1-campusfirst-india-1801626",
-    "deadline": "22 Nov 2026",
-    "first_seen": "2026-11-09T10:03:21.172371+00:00"
-  },
-  "unstop:slumdog questionnaire desi mela quiz": {
-    "title": "Slumdog Questionnaire - Desi MELA quiz",
-    "norm_title": "slumdog questionnaire desi mela quiz",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/slumdog-questionnaire-fitoor-plaksha-university-1762197",
-    "norm_url": "https://unstop.com/quiz/slumdog-questionnaire-fitoor-plaksha-university-1762197",
-    "deadline": "11 Nov 2026",
-    "first_seen": "2026-11-09T10:03:21.172371+00:00"
-  },
   "unstop (mlr institute of technology (mlrit), hyderabad):zenith26": {
     "title": "Zenith'26",
     "norm_title": "zenith26",
@@ -3904,5 +3859,149 @@
     "norm_url": "https://earn.superteam.fun/listings/bounties/build-station-winter-challenge-race-updates",
     "deadline": "2027-01-19",
     "first_seen": "2026-12-08T13:32:56.385309+00:00"
+  },
+  "unstop (pragati university):bug2gold": {
+    "title": "Bug2Gold",
+    "norm_title": "bug2gold",
+    "platform": "Unstop (Pragati university)",
+    "apply_url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982",
+    "norm_url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982",
+    "deadline": "10 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (avantika university):ragnathon hackathon": {
+    "title": "RAGNATHON – Hackathon",
+    "norm_title": "ragnathon hackathon",
+    "platform": "Unstop (Avantika University)",
+    "apply_url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+    "norm_url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+    "deadline": "02 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (indian institute of technology (iit), jodhpur):code wars": {
+    "title": "Code Wars",
+    "norm_title": "code wars",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Jodhpur)",
+    "apply_url": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+    "norm_url": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+    "deadline": "27 Feb 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (ofpeople foundation):30day ai agent challenge build a working ai agent get it verified ofed professionals": {
+    "title": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
+    "norm_title": "30day ai agent challenge build a working ai agent get it verified ofed professionals",
+    "platform": "Unstop (Ofpeople Foundation)",
+    "apply_url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+    "norm_url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+    "deadline": "07 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (axis institute of technology and management):hackathoncodechallenges": {
+    "title": "Hackathon/Codechallenges",
+    "norm_title": "hackathoncodechallenges",
+    "platform": "Unstop (Axis Institute of Technology and Management)",
+    "apply_url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+    "norm_url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+    "deadline": "23 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (thakur ramnarayan college of arts and commerce):hackcrypt 20 beyond the red line": {
+    "title": "HackCrypt 2.0: Beyond the Red Line",
+    "norm_title": "hackcrypt 20 beyond the red line",
+    "platform": "Unstop (Thakur Ramnarayan College of Arts and Commerce)",
+    "apply_url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+    "norm_url": "https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-1850696",
+    "deadline": "22 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (indian institute of management (iim), indore):hackwise the hackathon event iris27": {
+    "title": "Hackwise: The Hackathon Event | IRIS'27",
+    "norm_title": "hackwise the hackathon event iris27",
+    "platform": "Unstop (Indian Institute of Management (IIM), Indore)",
+    "apply_url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+    "norm_url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+    "deadline": "19 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (army institute of technology (ait), pune):bypass ctf": {
+    "title": "Bypass CTF",
+    "norm_title": "bypass ctf",
+    "platform": "Unstop (Army Institute of Technology (AIT), Pune)",
+    "apply_url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+    "norm_url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+    "deadline": "25 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (justcode):justcodeit hackathon": {
+    "title": "JustCodeIt Hackathon",
+    "norm_title": "justcodeit hackathon",
+    "platform": "Unstop (JustCode)",
+    "apply_url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+    "norm_url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+    "deadline": "31 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (rajarambapu institute of technology (rit), sangli):cloudquest rajarambapu institute of technology": {
+    "title": "CloudQuest - Rajarambapu Institute of Technology",
+    "norm_title": "cloudquest rajarambapu institute of technology",
+    "platform": "Unstop (Rajarambapu Institute of Technology (RIT), Sangli)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-rajarambapu-institute-of-technology-rajarambapu-institute-of-technology-rit-sangli-1850235",
+    "norm_url": "https://unstop.com/quiz/cloudquest-rajarambapu-institute-of-technology-rajarambapu-institute-of-technology-rit-sangli-1850235",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):behind the screen the hidden business of everyday tech": {
+    "title": "Behind the Screen: The Hidden Business of Everyday Tech",
+    "norm_title": "behind the screen the hidden business of everyday tech",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/behind-the-screen-the-hidden-business-of-everyday-tech-iim-rohtak-1850000",
+    "norm_url": "https://unstop.com/quiz/behind-the-screen-the-hidden-business-of-everyday-tech-iim-rohtak-1850000",
+    "deadline": "11 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (pune vidyarthi griha's college of engineering & s.s. dhamankar institute of management, nashik):cloudquest pvgce ssdim": {
+    "title": "CloudQuest - PVGCE & SSDIM",
+    "norm_title": "cloudquest pvgce ssdim",
+    "platform": "Unstop (Pune Vidyarthi Griha's College of Engineering & S.S. Dhamankar Institute of Management, Nashik)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-pvgce-ssdim-pune-vidyarthi-grihas-college-of-engineering-ss-dhamankar-institute-of-management-nashik-1850232",
+    "norm_url": "https://unstop.com/quiz/cloudquest-pvgce-ssdim-pune-vidyarthi-grihas-college-of-engineering-ss-dhamankar-institute-of-management-nashik-1850232",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (indian institute of technology (iit), jodhpur):quant quiz": {
+    "title": "Quant Quiz",
+    "norm_title": "quant quiz",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Jodhpur)",
+    "apply_url": "https://unstop.com/quiz/quant-quiz-indian-institute-of-technology-iit-jodhpur-1850390",
+    "norm_url": "https://unstop.com/quiz/quant-quiz-indian-institute-of-technology-iit-jodhpur-1850390",
+    "deadline": "21 Feb 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (gls university (glsu), ahmedabad, gujrat):cloudquest gls university": {
+    "title": "CloudQuest - GLS University",
+    "norm_title": "cloudquest gls university",
+    "platform": "Unstop (GLS University (GLSU), Ahmedabad, Gujrat)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-gls-university-gls-university-glsu-ahmedabad-gujrat-1850450",
+    "norm_url": "https://unstop.com/quiz/cloudquest-gls-university-gls-university-glsu-ahmedabad-gujrat-1850450",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (gh raisoni college of engineering nagpur):cloudquest gh raisoni college of engineering": {
+    "title": "CloudQuest - GH Raisoni College of Engineering",
+    "norm_title": "cloudquest gh raisoni college of engineering",
+    "platform": "Unstop (GH Raisoni College of Engineering Nagpur)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071",
+    "norm_url": "https://unstop.com/quiz/cloudquest-gh-raisoni-college-of-engineering-gh-raisoni-college-of-engineering-nagpur-1852071",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
+  },
+  "unstop (ofpeople foundation):ai readiness quiz": {
+    "title": "AI Readiness Quiz",
+    "norm_title": "ai readiness quiz",
+    "platform": "Unstop (Ofpeople Foundation)",
+    "apply_url": "https://unstop.com/quiz/ai-readiness-quiz-ofpeople-foundation-1851297",
+    "norm_url": "https://unstop.com/quiz/ai-readiness-quiz-ofpeople-foundation-1851297",
+    "deadline": "23 Dec 2026",
+    "first_seen": "2026-12-09T15:14:31.265877+00:00"
   }
 }
