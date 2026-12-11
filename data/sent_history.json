@@ -1,121 +1,4 @@
 {
-  "unstop (hoollow):the forge": {
-    "title": "The Forge",
-    "norm_title": "the forge",
-    "platform": "Unstop (Hoollow)",
-    "apply_url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
-    "norm_url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
-    "deadline": "16 Dec 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (geek room):hacksmart 20": {
-    "title": "Hacksmart 2.0",
-    "norm_title": "hacksmart 20",
-    "platform": "Unstop (Geek Room)",
-    "apply_url": "https://unstop.com/hackathons/hacksmart-20-geek-room-1799091",
-    "norm_url": "https://unstop.com/hackathons/hacksmart-20-geek-room-1799091",
-    "deadline": "15 Dec 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (international institute of information technology (iiit), bhubaneswar):craft n code delhi": {
-    "title": "Craft N Code Delhi",
-    "norm_title": "craft n code delhi",
-    "platform": "Unstop (International Institute of Information Technology (IIIT), Bhubaneswar)",
-    "apply_url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-    "norm_url": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-    "deadline": "06 Feb 2027",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (hackclub):haven ahmedabad": {
-    "title": "Haven Ahmedabad",
-    "norm_title": "haven ahmedabad",
-    "platform": "Unstop (Hackclub)",
-    "apply_url": "https://unstop.com/hackathons/haven-ahmedabad-hackclub-1769964",
-    "norm_url": "https://unstop.com/hackathons/haven-ahmedabad-hackclub-1769964",
-    "deadline": "13 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (international institute of information technology (iiit), bhubaneswar):craft n code odisha": {
-    "title": "Craft N Code Odisha",
-    "norm_title": "craft n code odisha",
-    "platform": "Unstop (International Institute of Information Technology (IIIT), Bhubaneswar)",
-    "apply_url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246",
-    "norm_url": "https://unstop.com/hackathons/craft-n-code-odisha-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1773246",
-    "deadline": "06 Feb 2027",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (indian institute of management (iim), udaipur):ops quiz": {
-    "title": "Ops Quiz",
-    "norm_title": "ops quiz",
-    "platform": "Unstop (Indian Institute of Management (IIM), Udaipur)",
-    "apply_url": "https://unstop.com/quiz/ops-quiz-solaris-2026--1803958",
-    "norm_url": "https://unstop.com/quiz/ops-quiz-solaris-2026--1803958",
-    "deadline": "24 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (buddha institute of technology (bit), gorakhpur):claude ai quiz challenge": {
-    "title": "Claude AI Quiz Challenge",
-    "norm_title": "claude ai quiz challenge",
-    "platform": "Unstop (Buddha Institute of Technology (BIT), Gorakhpur)",
-    "apply_url": "https://unstop.com/quiz/claude-ai-quiz-challenge-buddha-institute-of-technology-bit-gorakhpur-1805544",
-    "norm_url": "https://unstop.com/quiz/claude-ai-quiz-challenge-buddha-institute-of-technology-bit-gorakhpur-1805544",
-    "deadline": "01 Dec 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (sri guru tegh bahadur khalsa college (sgtb khalsa), university of delhi (du), new delhi):storage wars 20": {
-    "title": "Storage Wars 2.0",
-    "norm_title": "storage wars 20",
-    "platform": "Unstop (Sri Guru Tegh Bahadur Khalsa College (SGTB Khalsa), University of Delhi (DU), New Delhi)",
-    "apply_url": "https://unstop.com/quiz/storage-wars-20-sri-guru-tegh-bahadur-khalsa-college-sgtb-khalsa-du-new-delhi-1804812",
-    "norm_url": "https://unstop.com/quiz/storage-wars-20-sri-guru-tegh-bahadur-khalsa-college-sgtb-khalsa-du-new-delhi-1804812",
-    "deadline": "16 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (techzen innovation):tech trivia": {
-    "title": "Tech Trivia",
-    "norm_title": "tech trivia",
-    "platform": "Unstop (TechZen Innovation)",
-    "apply_url": "https://unstop.com/quiz/tech-trivia-techzen-innovation-1804879",
-    "norm_url": "https://unstop.com/quiz/tech-trivia-techzen-innovation-1804879",
-    "deadline": "25 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (e-cell, kiet deemed to be university):motivational expert sessions by successful innovators entrepreneurs": {
-    "title": "Motivational Expert Sessions by Successful innovators & Entrepreneurs",
-    "norm_title": "motivational expert sessions by successful innovators entrepreneurs",
-    "platform": "Unstop (E-Cell, KIET Deemed to Be University)",
-    "apply_url": "https://unstop.com/workshops-webinars/entrepreneurship-unplugged-ideas-insights-impact-e-cell-kiet-deemed-to-be-university-1804406",
-    "norm_url": "https://unstop.com/workshops-webinars/entrepreneurship-unplugged-ideas-insights-impact-e-cell-kiet-deemed-to-be-university-1804406",
-    "deadline": "27 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "unstop (indiastox):indian equities prediction challenge": {
-    "title": "Indian Equities Prediction Challenge",
-    "norm_title": "indian equities prediction challenge",
-    "platform": "Unstop (Indiastox)",
-    "apply_url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1800853",
-    "norm_url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1800853",
-    "deadline": "14 Nov 2026",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "superteam earn:ssrfun beta launch challenge": {
-    "title": "SSR.FUN Beta Launch Challenge",
-    "norm_title": "ssrfun beta launch challenge",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/ssrfun-beta-launch-challenge",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/ssrfun-beta-launch-challenge",
-    "deadline": "2026-11-30",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
-  "superteam earn:build an autonomous capital agent on solana compete for 500 in rewards": {
-    "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
-    "norm_title": "build an autonomous capital agent on solana compete for 500 in rewards",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-    "deadline": "2026-12-10",
-    "first_seen": "2026-11-11T09:43:24.195756+00:00"
-  },
   "unstop (ganeshi lal bajaj institute of technology and management (glbitm), greater noida):android ignition": {
     "title": "Android Ignition",
     "norm_title": "android ignition",
@@ -4003,5 +3886,185 @@
     "norm_url": "https://earn.superteam.fun/listings/bounties/superteam-uk-internships-with-startups",
     "deadline": "2027-02-13",
     "first_seen": "2026-12-10T17:05:57.263874+00:00"
+  },
+  "unstop (ibm user group jalandhar):devsprint 2027 national online hackathon": {
+    "title": "DevSprint 2027 - National Online Hackathon",
+    "norm_title": "devsprint 2027 national online hackathon",
+    "platform": "Unstop (IBM User Group Jalandhar)",
+    "apply_url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634",
+    "norm_url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634",
+    "deadline": "26 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (pragati university):ebhigna 2k27 bug2gold": {
+    "title": "EBHIGNA 2K27 Bug2Gold",
+    "norm_title": "ebhigna 2k27 bug2gold",
+    "platform": "Unstop (Pragati university)",
+    "apply_url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+    "norm_url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+    "deadline": "25 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (kakaraparti bhavanarayana (kbn) college, kothapet, vijayawada):codespark india 2027 nationallevel hackathon": {
+    "title": "CodeSpark India 2027 – National-Level Hackathon",
+    "norm_title": "codespark india 2027 nationallevel hackathon",
+    "platform": "Unstop (Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada)",
+    "apply_url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
+    "norm_url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
+    "deadline": "02 Jan 2027",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (national institute of technology (nit), rourkela):hacknitr 80": {
+    "title": "HackNITR 8.0",
+    "norm_title": "hacknitr 80",
+    "platform": "Unstop (National Institute of Technology (NIT), Rourkela)",
+    "apply_url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
+    "norm_url": "https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976",
+    "deadline": "01 Jan 2027",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (pepper build):spice 01": {
+    "title": "SPICE 01",
+    "norm_title": "spice 01",
+    "platform": "Unstop (Pepper Build)",
+    "apply_url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+    "norm_url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+    "deadline": "25 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (vishnu institute of technology (vit), kovvada, andhra pradesh):abhinava 2k26": {
+    "title": "ABHINAVA - 2K26",
+    "norm_title": "abhinava 2k26",
+    "platform": "Unstop (Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh)",
+    "apply_url": "https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324",
+    "norm_url": "https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-technology-vit-kovvada-andhra-pradesh-1832324",
+    "deadline": "31 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (vijaybhoomi university):neural nexus aiml hackathon elevate 30": {
+    "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
+    "norm_title": "neural nexus aiml hackathon elevate 30",
+    "platform": "Unstop (Vijaybhoomi University)",
+    "apply_url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
+    "norm_url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
+    "deadline": "26 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (indian institute of technology (iit), jodhpur):hackaday": {
+    "title": "Hack'A'Day",
+    "norm_title": "hackaday",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Jodhpur)",
+    "apply_url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031",
+    "norm_url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031",
+    "deadline": "25 Feb 2027",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (mahakal institute of technology, ujjain):cloudquest mit ujjain": {
+    "title": "CloudQuest - MIT Ujjain",
+    "norm_title": "cloudquest mit ujjain",
+    "platform": "Unstop (Mahakal Institute of Technology, Ujjain)",
+    "apply_url": "https://unstop.com/quiz/cloudquest-mit-ujjain-mahakal-institute-of-technology-ujjain-1853902",
+    "norm_url": "https://unstop.com/quiz/cloudquest-mit-ujjain-mahakal-institute-of-technology-ujjain-1853902",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (gautam buddha university (gbu), greater noida):elite coders winter of code 2026 campus ambassador program": {
+    "title": "Elite Coders Winter of Code 2026 | Campus Ambassador Program",
+    "norm_title": "elite coders winter of code 2026 campus ambassador program",
+    "platform": "Unstop (Gautam Buddha University (GBU), Greater Noida)",
+    "apply_url": "https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956",
+    "norm_url": "https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956",
+    "deadline": "20 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (chandigarh university (cu), ajitgarh, punjab):side quest irl think solve win": {
+    "title": "Side Quest IRL – Think. Solve. Win!",
+    "norm_title": "side quest irl think solve win",
+    "platform": "Unstop (Chandigarh University (CU), Ajitgarh, Punjab)",
+    "apply_url": "https://unstop.com/quiz/side-quest-irl-think-solve-win-chandigarh-university-cu-ajitgarh-punjab-1854629",
+    "norm_url": "https://unstop.com/quiz/side-quest-irl-think-solve-win-chandigarh-university-cu-ajitgarh-punjab-1854629",
+    "deadline": "15 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (project elevate):the current affairs circuit": {
+    "title": "The Current Affairs Circuit",
+    "norm_title": "the current affairs circuit",
+    "platform": "Unstop (Project Elevate)",
+    "apply_url": "https://unstop.com/quiz/the-current-affairs-circuit-project-elevate-1855147",
+    "norm_url": "https://unstop.com/quiz/the-current-affairs-circuit-project-elevate-1855147",
+    "deadline": "26 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (gautam buddha university (gbu), greater noida):aws ai challenge 2026 learn ai take quizzes win exciting prizes": {
+    "title": "AWS AI Challenge 2026 | Learn AI, Take Quizzes & Win Exciting Prizes",
+    "norm_title": "aws ai challenge 2026 learn ai take quizzes win exciting prizes",
+    "platform": "Unstop (Gautam Buddha University (GBU), Greater Noida)",
+    "apply_url": "https://unstop.com/quiz/aws-ai-challenge-2026-learn-ai-take-quizzes-win-exciting-prizes-gautam-buddha-university-gbu-greater-noida-1856385",
+    "norm_url": "https://unstop.com/quiz/aws-ai-challenge-2026-learn-ai-take-quizzes-win-exciting-prizes-gautam-buddha-university-gbu-greater-noida-1856385",
+    "deadline": "18 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (iitb):corporate duel esummit 2026": {
+    "title": "Corporate Duel - E-Summit 2026",
+    "norm_title": "corporate duel esummit 2026",
+    "platform": "Unstop (IITB)",
+    "apply_url": "https://unstop.com/quiz/corporate-duel-e-summit-2026-iitb-1856942",
+    "norm_url": "https://unstop.com/quiz/corporate-duel-e-summit-2026-iitb-1856942",
+    "deadline": "12 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (indian institute of technology (iit), jodhpur):tech trivia": {
+    "title": "Tech Trivia",
+    "norm_title": "tech trivia",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Jodhpur)",
+    "apply_url": "https://unstop.com/quiz/tech-trivia-prometeo27-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853625",
+    "norm_url": "https://unstop.com/quiz/tech-trivia-prometeo27-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853625",
+    "deadline": "27 Feb 2027",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):the world is broke quiz": {
+    "title": "The World Is Broke | Quiz",
+    "norm_title": "the world is broke quiz",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/the-world-is-broke-iim-rohtak-1855296",
+    "norm_url": "https://unstop.com/quiz/the-world-is-broke-iim-rohtak-1855296",
+    "deadline": "12 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (aspireup):agentic ai weekly quiz 3": {
+    "title": "Agentic AI Weekly Quiz - 3",
+    "norm_title": "agentic ai weekly quiz 3",
+    "platform": "Unstop (Aspireup)",
+    "apply_url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-3-aspireup-1855598",
+    "norm_url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-3-aspireup-1855598",
+    "deadline": "13 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "unstop (indiastox):indian equities prediction challenge": {
+    "title": "Indian Equities Prediction Challenge",
+    "norm_title": "indian equities prediction challenge",
+    "platform": "Unstop (Indiastox)",
+    "apply_url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1844856",
+    "norm_url": "https://unstop.com/competitions/indian-equities-prediction-challenge-indiastox-1844856",
+    "deadline": "12 Dec 2026",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "superteam earn:build an autonomous capital agent on solana compete for 500 in rewards": {
+    "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
+    "norm_title": "build an autonomous capital agent on solana compete for 500 in rewards",
+    "platform": "Superteam Earn",
+    "apply_url": "https://earn.superteam.fun/listings/bounties/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
+    "norm_url": "https://earn.superteam.fun/listings/bounties/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
+    "deadline": "2026-12-24",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
+  },
+  "superteam earn:create earn with transit share your trading experience": {
+    "title": "Create & Earn with Transit: Share Your Trading Experience",
+    "norm_title": "create earn with transit share your trading experience",
+    "platform": "Superteam Earn",
+    "apply_url": "https://earn.superteam.fun/listings/bounties/create-and-earn-with-transit-share-your-trading-experience",
+    "norm_url": "https://earn.superteam.fun/listings/bounties/create-and-earn-with-transit-share-your-trading-experience",
+    "deadline": "2026-12-28",
+    "first_seen": "2026-12-11T18:31:00.442333+00:00"
   }
 }
