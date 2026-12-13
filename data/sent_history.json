@@ -1,121 +1,4 @@
 {
-  "unstop (the national institute of engineering, karnataka):data sprint 20": {
-    "title": "Data Sprint 2.0",
-    "norm_title": "data sprint 20",
-    "platform": "Unstop (The National Institute of Engineering, Karnataka)",
-    "apply_url": "https://unstop.com/hackathons/data-sprint-20-anveshan-nie-1807080",
-    "norm_url": "https://unstop.com/hackathons/data-sprint-20-anveshan-nie-1807080",
-    "deadline": "22 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (hoollow):bad ideas only": {
-    "title": "Bad Ideas Only",
-    "norm_title": "bad ideas only",
-    "platform": "Unstop (Hoollow)",
-    "apply_url": "https://unstop.com/hackathons/bad-ideas-only-hoollow-1805107",
-    "norm_url": "https://unstop.com/hackathons/bad-ideas-only-hoollow-1805107",
-    "deadline": "30 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (dr. ambedkar institute of technology for divyangjan):promptwars x aith": {
-    "title": "PromptWars X AITH",
-    "norm_title": "promptwars x aith",
-    "platform": "Unstop (Dr. Ambedkar Institute of Technology for Divyangjan)",
-    "apply_url": "https://unstop.com/hackathons/promptwars-x-aITH-dr-ambedkar-institute-of-technology-for-divyangjan-1807596",
-    "norm_url": "https://unstop.com/hackathons/promptwars-x-aITH-dr-ambedkar-institute-of-technology-for-divyangjan-1807596",
-    "deadline": "20 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (gm university davanagere):capture the flag ctf": {
-    "title": "Capture The Flag (CTF)",
-    "norm_title": "capture the flag ctf",
-    "platform": "Unstop (GM University Davanagere)",
-    "apply_url": "https://unstop.com/hackathons/capture-the-flag-ctf-ignitron-2k26-gm-university-davanagere-1791574",
-    "norm_url": "https://unstop.com/hackathons/capture-the-flag-ctf-ignitron-2k26-gm-university-davanagere-1791574",
-    "deadline": "03 Dec 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (hackkro):hackkro codebyte 2026": {
-    "title": "HackKro CodeByte 2026",
-    "norm_title": "hackkro codebyte 2026",
-    "platform": "Unstop (HackKro)",
-    "apply_url": "https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297",
-    "norm_url": "https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297",
-    "deadline": "07 Dec 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (gm university davanagere):code rush 24 hours hackathon": {
-    "title": "Code Rush – 24 Hours Hackathon",
-    "norm_title": "code rush 24 hours hackathon",
-    "platform": "Unstop (GM University Davanagere)",
-    "apply_url": "https://unstop.com/hackathons/code-rush-24-hours-hackathon-ignitron-2k26-gm-university-davanagere-1791410",
-    "norm_url": "https://unstop.com/hackathons/code-rush-24-hours-hackathon-ignitron-2k26-gm-university-davanagere-1791410",
-    "deadline": "30 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (quik cpq solutions llp):quikcpq ai innovation challenge 2027": {
-    "title": "QuikCPQ AI Innovation Challenge 2027",
-    "norm_title": "quikcpq ai innovation challenge 2027",
-    "platform": "Unstop (Quik CPQ Solutions LLP)",
-    "apply_url": "https://unstop.com/hackathons/quikcpq-ai-innovation-challenge-2027-quik-cpq-solutions-llp-1806984",
-    "norm_url": "https://unstop.com/hackathons/quikcpq-ai-innovation-challenge-2027-quik-cpq-solutions-llp-1806984",
-    "deadline": "27 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "unstop (vidyantar foundation):ai for everyone check your knowledge on ai": {
-    "title": "AI for Everyone - Check your knowledge on AI",
-    "norm_title": "ai for everyone check your knowledge on ai",
-    "platform": "Unstop (Vidyantar Foundation)",
-    "apply_url": "https://unstop.com/quiz/ai-for-everyone-check-your-knowledge-on-ai-vidyantar-foundation-1772807",
-    "norm_url": "https://unstop.com/quiz/ai-for-everyone-check-your-knowledge-on-ai-vidyantar-foundation-1772807",
-    "deadline": "13 Nov 2026",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "superteam earn:the raenest global bounty writing video animation bounty": {
-    "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
-    "norm_title": "the raenest global bounty writing video animation bounty",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/the-raenest-global-bounty-writing-video-and-animation",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/the-raenest-global-bounty-writing-video-and-animation",
-    "deadline": "2026-12-13",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "superteam earn:startup village chitwan gaida race": {
-    "title": "Startup Village Chitwan - Gaida Race",
-    "norm_title": "startup village chitwan gaida race",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/startup-village-chitwan-gaida-race",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/startup-village-chitwan-gaida-race",
-    "deadline": "2026-11-14",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "superteam earn:play a cat game 40 players win 5 usdc each": {
-    "title": "Play a cat game. 40 players win 5 USDC each.",
-    "norm_title": "play a cat game 40 players win 5 usdc each",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/play-a-cat-game-40-players-win-5-usdc-each",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/play-a-cat-game-40-players-win-5-usdc-each",
-    "deadline": "2026-11-15",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "superteam earn:a narrative of buying baobao on paj twitter thread": {
-    "title": "A Narrative of Buying BAOBAO on PAJ - Twitter thread",
-    "norm_title": "a narrative of buying baobao on paj twitter thread",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/a-narrative-of-buying-baobao-on-paj-twitter-x-thread",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/a-narrative-of-buying-baobao-on-paj-twitter-x-thread",
-    "deadline": "2026-11-21",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
-  "superteam earn:create nosana content explainer threadarticle or creative memevideo": {
-    "title": "Create Nosana content: Explainer Thread/Article or Creative Meme/Video",
-    "norm_title": "create nosana content explainer threadarticle or creative memevideo",
-    "platform": "Superteam Earn",
-    "apply_url": "https://earn.superteam.fun/listings/bounties/create-nosana-content-explainer-threadarticle-or-creative-memevideo",
-    "norm_url": "https://earn.superteam.fun/listings/bounties/create-nosana-content-explainer-threadarticle-or-creative-memevideo",
-    "deadline": "2026-11-25",
-    "first_seen": "2026-11-13T09:51:15.500929+00:00"
-  },
   "unstop (jain college of engineering & technology):hackignite 10 24 hours national level hackathon": {
     "title": "Hackignite 1.0 – 24 Hours National Level Hackathon",
     "norm_title": "hackignite 10 24 hours national level hackathon",
@@ -4048,5 +3931,95 @@
     "norm_url": "https://unstop.com/quiz/cfa-level-1-fixed-income-live-mock-test-poonji-vidya-technologies-private-limited-1858558",
     "deadline": "27 Dec 2026",
     "first_seen": "2026-12-12T17:09:05.552806+00:00"
+  },
+  "unstop (shree venkateshwara hi-tech engineering college):hacktron 2026": {
+    "title": "Hacktron 2026",
+    "norm_title": "hacktron 2026",
+    "platform": "Unstop (Shree Venkateshwara Hi-Tech Engineering College)",
+    "apply_url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+    "norm_url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+    "deadline": "06 Feb 2027",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (madhav institute of technology and science (mits), gwalior):acm codenite 2027": {
+    "title": "ACM CodeNite 2027",
+    "norm_title": "acm codenite 2027",
+    "platform": "Unstop (Madhav Institute of Technology and Science (MITS), Gwalior)",
+    "apply_url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "norm_url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "deadline": "03 Feb 2027",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (devharbour):asia hackathon": {
+    "title": "ASIA Hackathon",
+    "norm_title": "asia hackathon",
+    "platform": "Unstop (DevHarbour)",
+    "apply_url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "norm_url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (hack on-line):hack online": {
+    "title": "Hack On-Line",
+    "norm_title": "hack online",
+    "platform": "Unstop (Hack On-Line)",
+    "apply_url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+    "norm_url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+    "deadline": "28 Feb 2027",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (baloon):baloon national hackathon 20": {
+    "title": "Baloon National Hackathon 2.0",
+    "norm_title": "baloon national hackathon 20",
+    "platform": "Unstop (Baloon)",
+    "apply_url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
+    "norm_url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
+    "deadline": "28 Dec 2026",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (aspireup):agentic ai weekly quiz 4": {
+    "title": "Agentic AI Weekly Quiz - 4",
+    "norm_title": "agentic ai weekly quiz 4",
+    "platform": "Unstop (Aspireup)",
+    "apply_url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-4-aspireup-1861003",
+    "norm_url": "https://unstop.com/quiz/agentic-ai-weekly-quiz-4-aspireup-1861003",
+    "deadline": "20 Dec 2026",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (vrindavan chandrodaya mandir, vrindavan):gita gauntlet a bhagavad gita quiz": {
+    "title": "Gita Gauntlet - A Bhagavad Gita Quiz",
+    "norm_title": "gita gauntlet a bhagavad gita quiz",
+    "platform": "Unstop (Vrindavan Chandrodaya Mandir, Vrindavan)",
+    "apply_url": "https://unstop.com/quiz/gita-gauntlet-a-bhagavad-gita-quiz-vrindavan-chandrodaya-mandir-vrindavan-1860417",
+    "norm_url": "https://unstop.com/quiz/gita-gauntlet-a-bhagavad-gita-quiz-vrindavan-chandrodaya-mandir-vrindavan-1860417",
+    "deadline": "19 Dec 2026",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):lights camera action quiz 1 finding the audience": {
+    "title": "Lights, Camera, Action : Quiz 1 : Finding the Audience",
+    "norm_title": "lights camera action quiz 1 finding the audience",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/lights-camera-action-quiz-1-finding-the-audience-iim-rohtak-1861259",
+    "norm_url": "https://unstop.com/quiz/lights-camera-action-quiz-1-finding-the-audience-iim-rohtak-1861259",
+    "deadline": "15 Dec 2026",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):finsight sharpen your financial insight 13": {
+    "title": "FinSight: Sharpen Your Financial Insight - 13",
+    "norm_title": "finsight sharpen your financial insight 13",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-13-iim-rohtak-1859470",
+    "norm_url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-13-iim-rohtak-1859470",
+    "deadline": "15 Dec 2026",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
+  },
+  "superteam earn:the raenest global bounty writing video animation bounty": {
+    "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
+    "norm_title": "the raenest global bounty writing video animation bounty",
+    "platform": "Superteam Earn",
+    "apply_url": "https://earn.superteam.fun/listings/bounties/the-raenest-global-bounty-writing-video-and-animation",
+    "norm_url": "https://earn.superteam.fun/listings/bounties/the-raenest-global-bounty-writing-video-and-animation",
+    "deadline": "2026-12-13",
+    "first_seen": "2026-12-13T16:24:27.569733+00:00"
   }
 }
