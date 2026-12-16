@@ -1,76 +1,4 @@
 {
-  "unstop (iit bombay):the algo trading innovation challenge": {
-    "title": "The Algo Trading Innovation Challenge",
-    "norm_title": "the algo trading innovation challenge",
-    "platform": "Unstop (IIT Bombay)",
-    "apply_url": "https://unstop.com/hackathons/the-algo-trading-innovation-challenge-iit-bombay-1811240",
-    "norm_url": "https://unstop.com/hackathons/the-algo-trading-innovation-challenge-iit-bombay-1811240",
-    "deadline": "29 Nov 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (edulinkup):elu build": {
-    "title": "ELU Build",
-    "norm_title": "elu build",
-    "platform": "Unstop (EduLinkUp)",
-    "apply_url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493",
-    "norm_url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493",
-    "deadline": "25 Dec 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (iiit bhubaneswar):craft n code haryana": {
-    "title": "Craft N Code Haryana",
-    "norm_title": "craft n code haryana",
-    "platform": "Unstop (IIIT Bhubaneswar)",
-    "apply_url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-    "norm_url": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-    "deadline": "06 Feb 2027",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (rait navi mumbai):raitctf 20": {
-    "title": "RAIT-CTF 2.0",
-    "norm_title": "raitctf 20",
-    "platform": "Unstop (RAIT Navi Mumbai)",
-    "apply_url": "https://unstop.com/quiz/rait-ctf-20-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1769033",
-    "norm_url": "https://unstop.com/quiz/rait-ctf-20-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1769033",
-    "deadline": "31 Jan 2027",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (iim rohtak):jargon buster": {
-    "title": "Jargon Buster",
-    "norm_title": "jargon buster",
-    "platform": "Unstop (IIM Rohtak)",
-    "apply_url": "https://unstop.com/quiz/jargon-buster-iim-rohtak-1812410",
-    "norm_url": "https://unstop.com/quiz/jargon-buster-iim-rohtak-1812410",
-    "deadline": "19 Nov 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (3r zero waste pvt ltd):karmaverse green champions quiz childrens day special 2026": {
-    "title": "KarmaVerse Green Champions Quiz – Children's Day Special 2026",
-    "norm_title": "karmaverse green champions quiz childrens day special 2026",
-    "platform": "Unstop (3R Zero Waste Pvt Ltd)",
-    "apply_url": "https://unstop.com/quiz/karmaverse-green-champions-quiz-childrens-day-special-2026-karmaverse-green-creator-challenge-childrens-day-special-1809771",
-    "norm_url": "https://unstop.com/quiz/karmaverse-green-champions-quiz-childrens-day-special-2026-karmaverse-green-creator-challenge-childrens-day-special-1809771",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (techzen innovation):techzen ai challenge 2026": {
-    "title": "TechZen AI Challenge 2026",
-    "norm_title": "techzen ai challenge 2026",
-    "platform": "Unstop (TechZen Innovation)",
-    "apply_url": "https://unstop.com/quiz/techzen-ai-challenge-2026-techzen-innovation-1812236",
-    "norm_url": "https://unstop.com/quiz/techzen-ai-challenge-2026-techzen-innovation-1812236",
-    "deadline": "02 Dec 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
-  "unstop (ditto insurance):ditto by finshots strategy sprint season 1": {
-    "title": "Ditto by Finshots Strategy Sprint: Season 1",
-    "norm_title": "ditto by finshots strategy sprint season 1",
-    "platform": "Unstop (Ditto Insurance)",
-    "apply_url": "https://unstop.com/competitions/ditto-by-finshots-strategy-sprint-season-1-ditto-insurance-1808031",
-    "norm_url": "https://unstop.com/competitions/ditto-by-finshots-strategy-sprint-season-1-ditto-insurance-1808031",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-16T10:01:09.047978+00:00"
-  },
   "unstop (guru nanak dev engineering college bidar):spectrum 10 24 hour national level hackathon": {
     "title": "Spectrum 1.0 – 24 Hour National Level Hackathon",
     "norm_title": "spectrum 10 24 hour national level hackathon",
@@ -4336,5 +4264,176 @@
     "norm_url": "https://earn.superteam.fun/listings/bounties/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
     "deadline": "2026-12-22",
     "first_seen": "2026-12-15T21:58:15.857207+00:00"
+  },
+  "unstop (indian institute of technology (iit), madras):shaastra fedex hackathon 2027": {
+    "title": "Shaastra FedEx Hackathon 2027",
+    "norm_title": "shaastra fedex hackathon 2027",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Madras)",
+    "apply_url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+    "norm_url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+    "deadline": "06 Jan 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (product space):agentic ai hackathon": {
+    "title": "Agentic AI Hackathon",
+    "norm_title": "agentic ai hackathon",
+    "platform": "Unstop (Product Space)",
+    "apply_url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
+    "norm_url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
+    "deadline": "27 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (product space):agentic product hackathon": {
+    "title": "Agentic Product Hackathon",
+    "norm_title": "agentic product hackathon",
+    "platform": "Unstop (Product Space)",
+    "apply_url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
+    "norm_url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
+    "deadline": "27 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (k.r. mangalam university):hack krmu 60": {
+    "title": "HACK KRMU 6.0",
+    "norm_title": "hack krmu 60",
+    "platform": "Unstop (K.R. Mangalam University)",
+    "apply_url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+    "norm_url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+    "deadline": "27 Feb 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (mit world peace university, pune, maharashtra):vishwanova 20 national level project competition": {
+    "title": "VishwaNova 2.0 National Level Project Competition",
+    "norm_title": "vishwanova 20 national level project competition",
+    "platform": "Unstop (MIT World Peace University, Pune, Maharashtra)",
+    "apply_url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
+    "norm_url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
+    "deadline": "11 Feb 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (product space):ai product buildathon": {
+    "title": "AI Product Buildathon",
+    "norm_title": "ai product buildathon",
+    "platform": "Unstop (Product Space)",
+    "apply_url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+    "norm_url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+    "deadline": "27 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (product space):ai agent sprint hackathon": {
+    "title": "Ai Agent Sprint Hackathon",
+    "norm_title": "ai agent sprint hackathon",
+    "platform": "Unstop (Product Space)",
+    "apply_url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
+    "norm_url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
+    "deadline": "27 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (cadd centre sriperumbudur):caddathon": {
+    "title": "CADDATHON",
+    "norm_title": "caddathon",
+    "platform": "Unstop (Cadd Centre Sriperumbudur)",
+    "apply_url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+    "norm_url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (unstop igniters club srm ap):coding in christmas": {
+    "title": "Coding in Christmas",
+    "norm_title": "coding in christmas",
+    "platform": "Unstop (Unstop Igniters Club SRM AP)",
+    "apply_url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+    "norm_url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+    "deadline": "26 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (sri eshwar college of engineering (sece)):cloudathon": {
+    "title": "Cloudathon",
+    "norm_title": "cloudathon",
+    "platform": "Unstop (Sri Eshwar College of Engineering (SECE))",
+    "apply_url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
+    "norm_url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
+    "deadline": "28 Jan 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (pravin patil college of engineering and technology mira bhayandar):mackathons primus 2026 70000 prize pool hackathon": {
+    "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+    "norm_title": "mackathons primus 2026 70000 prize pool hackathon",
+    "platform": "Unstop (Pravin Patil College of engineering and Technology Mira Bhayandar)",
+    "apply_url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+    "norm_url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+    "deadline": "30 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (cosmino):cosmothon junior": {
+    "title": "Cosmothon Junior",
+    "norm_title": "cosmothon junior",
+    "platform": "Unstop (Cosmino)",
+    "apply_url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
+    "norm_url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
+    "deadline": "20 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (aditya university):java reassessment": {
+    "title": "Java Re-Assessment",
+    "norm_title": "java reassessment",
+    "platform": "Unstop (Aditya University)",
+    "apply_url": "https://unstop.com/hackathons/java-re-assessment-aditya-university-1849884",
+    "norm_url": "https://unstop.com/hackathons/java-re-assessment-aditya-university-1849884",
+    "deadline": "16 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (aditya university):java coding exam": {
+    "title": "Java Coding Exam",
+    "norm_title": "java coding exam",
+    "platform": "Unstop (Aditya University)",
+    "apply_url": "https://unstop.com/hackathons/java-coding-exam-aditya-university-1867218",
+    "norm_url": "https://unstop.com/hackathons/java-coding-exam-aditya-university-1867218",
+    "deadline": "16 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (indian institute of technology (iit), patna):bizz quiz 2027": {
+    "title": "Bizz Quiz 2027",
+    "norm_title": "bizz quiz 2027",
+    "platform": "Unstop (Indian Institute of Technology (IIT), Patna)",
+    "apply_url": "https://unstop.com/quiz/bizz-quiz-2027-e-summit27-indian-institute-of-technology-iit-patna-1867842",
+    "norm_url": "https://unstop.com/quiz/bizz-quiz-2027-e-summit27-indian-institute-of-technology-iit-patna-1867842",
+    "deadline": "28 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (code-a-nova):codeanova competitive aptitude quiz competition 2026": {
+    "title": "CODE-A-NOVA Competitive Aptitude Quiz Competition 2026",
+    "norm_title": "codeanova competitive aptitude quiz competition 2026",
+    "platform": "Unstop (Code-A-Nova)",
+    "apply_url": "https://unstop.com/quiz/code-a-nova-competitive-aptitude-quiz-competition-2026-code-a-nova-1867692",
+    "norm_url": "https://unstop.com/quiz/code-a-nova-competitive-aptitude-quiz-competition-2026-code-a-nova-1867692",
+    "deadline": "21 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):finsight sharpen your financial insight 14": {
+    "title": "FinSight: Sharpen Your Financial Insight - 14",
+    "norm_title": "finsight sharpen your financial insight 14",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-14-iim-rohtak-1867655",
+    "norm_url": "https://unstop.com/quiz/finsight-sharpen-your-financial-insight-14-iim-rohtak-1867655",
+    "deadline": "18 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (university of engineering and management (uem), kolkata):friday night blockbuster online mela quiz": {
+    "title": "Friday Night Blockbuster - Online MELA Quiz",
+    "norm_title": "friday night blockbuster online mela quiz",
+    "platform": "Unstop (University of Engineering and Management (UEM), Kolkata)",
+    "apply_url": "https://unstop.com/quiz/friday-night-blockbuster-online-mela-quiz-university-of-engineering-and-management-uem-kolkata-1863472",
+    "norm_url": "https://unstop.com/quiz/friday-night-blockbuster-online-mela-quiz-university-of-engineering-and-management-uem-kolkata-1863472",
+    "deadline": "08 Jan 2027",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
+  },
+  "unstop (indian institute of management (iim), calcutta):tech titans prodexpo 60": {
+    "title": "Tech Titans - ProdExpo 6.0",
+    "norm_title": "tech titans prodexpo 60",
+    "platform": "Unstop (Indian Institute of Management (IIM), Calcutta)",
+    "apply_url": "https://unstop.com/quiz/tech-titans-prodexpo-60-prodexpo-60-iim-calcutta-1860632",
+    "norm_url": "https://unstop.com/quiz/tech-titans-prodexpo-60-prodexpo-60-iim-calcutta-1860632",
+    "deadline": "18 Dec 2026",
+    "first_seen": "2026-12-16T13:39:13.088563+00:00"
   }
 }
