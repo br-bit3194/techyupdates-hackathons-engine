@@ -1,103 +1,4 @@
 {
-  "unstop:circuitx": {
-    "title": "CircuitX",
-    "norm_title": "circuitx",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
-    "norm_url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
-    "deadline": "20 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:merry shipmas bengaluru christmas ai hackathon": {
-    "title": "Merry Shipmas Bengaluru: Christmas AI Hackathon",
-    "norm_title": "merry shipmas bengaluru christmas ai hackathon",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028",
-    "norm_url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028",
-    "deadline": "12 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:myonne national bug bounty challenge 2026": {
-    "title": "MyOnne National Bug Bounty Challenge 2026",
-    "norm_title": "myonne national bug bounty challenge 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/myonne-national-bug-bounty-challenge-2026-myonne-amora-private-limited-1817686",
-    "norm_url": "https://unstop.com/hackathons/myonne-national-bug-bounty-challenge-2026-myonne-amora-private-limited-1817686",
-    "deadline": "28 Nov 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:buildfest 2026": {
-    "title": "Buildfest 2026",
-    "norm_title": "buildfest 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814",
-    "norm_url": "https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814",
-    "deadline": "30 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:truefoundry forgeathon techfest iit bombay 202627": {
-    "title": "TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27",
-    "norm_title": "truefoundry forgeathon techfest iit bombay 202627",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296",
-    "norm_url": "https://unstop.com/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296",
-    "deadline": "18 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:rajasthan police hackathon 2026": {
-    "title": "Rajasthan Police Hackathon 2026",
-    "norm_title": "rajasthan police hackathon 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639",
-    "norm_url": "https://unstop.com/hackathons/rajasthan-police-hackathon-2026-rajasthan-police-rajasathana-palsa-1818639",
-    "deadline": "29 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:innovate x": {
-    "title": "INNOVATE X",
-    "norm_title": "innovate x",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/hackathons/innovate-x-poornima-institute-of-engineering-technology-piet-jaipur-1818980",
-    "norm_url": "https://unstop.com/hackathons/innovate-x-poornima-institute-of-engineering-technology-piet-jaipur-1818980",
-    "deadline": "20 Nov 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:quiz carnival 2026": {
-    "title": "Quiz Carnival 2026",
-    "norm_title": "quiz carnival 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/quiz-carnival-2026-knowledge-institute-of-technology-kiot-tamil-nadu-1811342",
-    "norm_url": "https://unstop.com/quiz/quiz-carnival-2026-knowledge-institute-of-technology-kiot-tamil-nadu-1811342",
-    "deadline": "29 Nov 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:cs arena 2026 7day computer science quiz series": {
-    "title": "CS Arena 2026 - 7-Day Computer Science Quiz Series",
-    "norm_title": "cs arena 2026 7day computer science quiz series",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/cs-arena-2026-7-day-computer-science-quiz-series-the-national-institute-of-engineering-karnataka-1820730",
-    "norm_url": "https://unstop.com/quiz/cs-arena-2026-7-day-computer-science-quiz-series-the-national-institute-of-engineering-karnataka-1820730",
-    "deadline": "25 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:branded buttered quiz 7 the local twist": {
-    "title": "Branded & Buttered: Quiz 7 : The Local Twist",
-    "norm_title": "branded buttered quiz 7 the local twist",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/quiz/branded-buttered-quiz-7-the-local-twist-iim-rohtak-1789916",
-    "norm_url": "https://unstop.com/quiz/branded-buttered-quiz-7-the-local-twist-iim-rohtak-1789916",
-    "deadline": "21 Nov 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
-  "unstop:wealthnest national case study challenge 2026": {
-    "title": "WealthNest National Case Study Challenge 2026",
-    "norm_title": "wealthnest national case study challenge 2026",
-    "platform": "Unstop",
-    "apply_url": "https://unstop.com/competitions/wealthnest-national-case-study-challenge-2026-wealthnest-1819278",
-    "norm_url": "https://unstop.com/competitions/wealthnest-national-case-study-challenge-2026-wealthnest-1819278",
-    "deadline": "06 Dec 2026",
-    "first_seen": "2026-11-20T10:18:09.384267+00:00"
-  },
   "unstop (management development institute (mdi), gurgaon):thincovation 2026": {
     "title": "ThinCovation 2026",
     "norm_title": "thincovation 2026",
@@ -4642,5 +4543,113 @@
     "norm_url": "https://unstop.com/competitions/national-level-startup-ecosystem-challenge-2026-online-interactup-1873615",
     "deadline": "31 Dec 2026",
     "first_seen": "2026-12-20T08:33:42.721407+00:00"
+  },
+  "unstop (indian institute of information technology (iiit), bhagalpur):ml open enyugma 27iiit bhagalpur": {
+    "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
+    "norm_title": "ml open enyugma 27iiit bhagalpur",
+    "platform": "Unstop (Indian Institute of Information Technology (IIIT), Bhagalpur)",
+    "apply_url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+    "norm_url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+    "deadline": "20 Feb 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (evolvers hyderabad):evolvers hyderabad season 2": {
+    "title": "Evolvers Hyderabad Season 2",
+    "norm_title": "evolvers hyderabad season 2",
+    "platform": "Unstop (Evolvers Hyderabad)",
+    "apply_url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
+    "norm_url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
+    "deadline": "26 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (xavier institute of engineering):technova 2027": {
+    "title": "TechNova 2027",
+    "norm_title": "technova 2027",
+    "platform": "Unstop (Xavier Institute of Engineering)",
+    "apply_url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
+    "norm_url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
+    "deadline": "14 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (catalyst crew dev community):आrambh": {
+    "title": "आRAMBH",
+    "norm_title": "आrambh",
+    "platform": "Unstop (Catalyst Crew Dev Community)",
+    "apply_url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+    "norm_url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+    "deadline": "29 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (k. j. somaiya college of engineering (kjsce), vidyavihar):bharat ai launchpad 2027 nationallevel ai hackathon": {
+    "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+    "norm_title": "bharat ai launchpad 2027 nationallevel ai hackathon",
+    "platform": "Unstop (K. J. Somaiya College of Engineering (KJSCE), Vidyavihar)",
+    "apply_url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+    "norm_url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+    "deadline": "23 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (indian institute of information technology (iiit), bhagalpur):codestorm enyugma 27iiit bhagalpur": {
+    "title": "Codestorm | Enyugma '27-IIIT Bhagalpur",
+    "norm_title": "codestorm enyugma 27iiit bhagalpur",
+    "platform": "Unstop (Indian Institute of Information Technology (IIIT), Bhagalpur)",
+    "apply_url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
+    "norm_url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
+    "deadline": "21 Feb 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (indian institute of information technology (iiit), bhagalpur):osint sprint enyugma 27iiit bhagalpur": {
+    "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+    "norm_title": "osint sprint enyugma 27iiit bhagalpur",
+    "platform": "Unstop (Indian Institute of Information Technology (IIIT), Bhagalpur)",
+    "apply_url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+    "norm_url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+    "deadline": "19 Feb 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (indian institute of information technology (iiit), bhagalpur):indian probability challenge enyugma 27iiit bhagalpur": {
+    "title": "Indian Probability Challenge | Enyugma '27-IIIT Bhagalpur",
+    "norm_title": "indian probability challenge enyugma 27iiit bhagalpur",
+    "platform": "Unstop (Indian Institute of Information Technology (IIIT), Bhagalpur)",
+    "apply_url": "https://unstop.com/quiz/indian-probability-challenge-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-b-1874963",
+    "norm_url": "https://unstop.com/quiz/indian-probability-challenge-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-b-1874963",
+    "deadline": "20 Feb 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (skillumni):skillumni medical coding assesment": {
+    "title": "Skillumni Medical Coding Assesment",
+    "norm_title": "skillumni medical coding assesment",
+    "platform": "Unstop (Skillumni)",
+    "apply_url": "https://unstop.com/quiz/skillumni-medical-coding-assesment-skillumni-1876112",
+    "norm_url": "https://unstop.com/quiz/skillumni-medical-coding-assesment-skillumni-1876112",
+    "deadline": "04 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (indian institute of management (iim), rohtak):lights camera action quiz 3 star struck sales": {
+    "title": "Lights, Camera, Action : Quiz 3 : Star Struck Sales",
+    "norm_title": "lights camera action quiz 3 star struck sales",
+    "platform": "Unstop (Indian Institute of Management (IIM), Rohtak)",
+    "apply_url": "https://unstop.com/quiz/lights-camera-action-quiz-3-star-struck-sales-iim-rohtak-1876399",
+    "norm_url": "https://unstop.com/quiz/lights-camera-action-quiz-3-star-struck-sales-iim-rohtak-1876399",
+    "deadline": "23 Dec 2026",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (iste student chapter):national mathematics day math mania 2026": {
+    "title": "National Mathematics Day – Math Mania 2026",
+    "norm_title": "national mathematics day math mania 2026",
+    "platform": "Unstop (ISTE Student chapter)",
+    "apply_url": "https://unstop.com/quiz/national-mathematics-day-math-mania-2026-iste-student-chapter-1876155",
+    "norm_url": "https://unstop.com/quiz/national-mathematics-day-math-mania-2026-iste-student-chapter-1876155",
+    "deadline": "03 Jan 2027",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
+  },
+  "unstop (icfai business school (ibs), hyderabad):business quiz competition": {
+    "title": "Business Quiz Competition",
+    "norm_title": "business quiz competition",
+    "platform": "Unstop (ICFAI Business School (IBS), Hyderabad)",
+    "apply_url": "https://unstop.com/quiz/business-quiz-competition-ibs-hyderabad-1876776",
+    "norm_url": "https://unstop.com/quiz/business-quiz-competition-ibs-hyderabad-1876776",
+    "deadline": "23 Dec 2026",
+    "first_seen": "2026-12-21T09:23:13.043159+00:00"
   }
 }
